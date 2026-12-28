@@ -29,5 +29,8 @@ Decision on or after 8 Feb 2027 (four weeks): if the median Reel is still under 
 ## Already covered
 Pouilly-Fumé vs Pouilly-Fuissé, Burgundy levels, Extra Dry vs Brut, ruby vs tawny, Left vs Right Bank, white from black grapes. Carousels planned: "Chablis isn't a grape: 8 French names and what's inside" (17 Jan), "How to read a Rioja label" (24 Jan).
 
+## Approval
+Barbara approves every batch. Posts are created in Zernio with `requires_approval: true` and a date; they only go out once she says yes (then `posts_review_post`, decision approve). She can switch to full autopilot whenever she asks.
+
 ## Log
 - 28 Dec 2026: new strategy. Six videos made for 11 to 22 January.
