@@ -1,0 +1,33 @@
+# VinoPrep social playbook
+Living document: the weekly task reads it first and updates it.
+
+## Rhythm
+Mon exam trap (video), Wed in 45 seconds (video), Fri wine myth (video), Sun save this (carousel). 18:00 Europe/Paris, Instagram and Facebook.
+
+## Rules
+- One idea per post. Question or surprise on screen from the first frame. No logo opening.
+- Something moves or is shown: map, bottle, glass, grape, diagram. Never plain text on a plain background.
+- No "guess A, B, C or D" quizzes. No easy or silly wrong answers.
+- The app is mentioned in one post out of four at most.
+- Captions: under 500 characters, 1 question to readers, at most 5 hashtags. English. No em or en dashes.
+- Every wine fact checked against at least two reliable sources before rendering.
+- Informative tone, adults of legal drinking age, never encourage drinking. No claim of affiliation with WSET. No real brands or châteaux.
+
+## Baseline (28 Dec 2026)
+Instagram: 86 posts, 40 views, 2 followers. Facebook: 87 posts, 171 impressions, 2 followers. Old format: daily text carousels.
+
+## Targets
+Benchmark for accounts under 1,000 followers: median Reel reach 134 (Metricool and HypeAuditor, 2025).
+Decision on or after 8 Feb 2027 (four weeks): if the median Reel is still under 134 views, recommend stopping Instagram.
+
+## How to adjust
+- Judge a post only when it is at least 3 days old. Compare medians by format, not single posts.
+- Fewer than 6 videos measured: too early to change formats, only fix obvious problems.
+- Then: format with the best median gets one more slot, the weakest loses one. Reuse the winning type of opening line. One change at a time, written in the log.
+- Average watch time under 4 seconds: the opening is the problem. Good watch time but few views: distribution is the problem, not content.
+
+## Already covered
+Pouilly-Fumé vs Pouilly-Fuissé, Burgundy levels, Extra Dry vs Brut, ruby vs tawny, Left vs Right Bank, white from black grapes. Carousels planned: "Chablis isn't a grape: 8 French names and what's inside" (17 Jan), "How to read a Rioja label" (24 Jan).
+
+## Log
+- 28 Dec 2026: new strategy. Six videos made for 11 to 22 January.

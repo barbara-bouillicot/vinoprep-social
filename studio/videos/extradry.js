@@ -1,0 +1,12 @@
+// Extra Dry is sweeter than Brut
+const lab=(a,b,col)=>txt(a,0,-262,30,'mb',NAVY,1,'middle','letter-spacing=3')+(b.length?b.map((q,i)=>txt(q,0,-(b.length>1?200:178)+i*62,b.length>1?62:82,'pf',col)).join(''):'')+(b.length>1?'':txt('FRANCE',0,-126,19,'mo','#6b6558',1,'middle','letter-spacing=2'));
+const LA=lab('CHAMPAGNE',['Brut'],G2),LB=lab('CHAMPAGNE',['Extra','Dry'],RED);
+function a1(t){const w=Math.sin(t*3)*1.2,k=O(t,1.6,.2);return page(t)+(k<.5?wrap(['Which one','is drier?'],540,330,140,'pf',NAVY,'middle',1.05):sc(P(t,1.7,.4),540,380,wrap(['Not the one','you think.'],540,330,130,'pf',RED,'middle',1.05)))+bottle(310,1430,1.0,'#2f5a3d','#c9a24a',LA,w-1.5)+bottle(770,1430,1.0,'#2f5a3d','#c9a24a',LB,1.5-w)}
+const R=[['Brut Nature','under 3',3,'#dfe8c6'],['Extra Brut','0 to 6',6,'#d5dfa8'],['Brut','under 12',12,'#a9c26c'],['Extra Dry','12 to 17',17,'#e0a93e'],['Sec','17 to 32',32,'#d98a3a'],['Demi-Sec','32 to 50',50,'#c4553a']];
+function a2(t){const u=t-3.2;let r=`<rect width=1080 height=1920 fill="${NAVY}"/>`+up(P(u,.1),txt('Champagne sweetness',540,320,88,'pf','#fff'))+up(P(u,.3),txt('grams of sugar per litre',540,392,44,'mo','#c9cfdb'));
+ R.forEach((q,i)=>{const y=450+i*172,k=O(u,.6+i*.35,.5),hl=u>4.2&&(i==2||i==3),dim=u>4.2&&!hl?.35:1;r+=`<g opacity=${dim}><rect x=${70-(hl?14:0)} y=${y-(hl?6:0)} width=${940*k+(hl?28:0)} height=${148+(hl?12:0)} rx=30 fill="${hl?'#fff':'#2b3448'}"/>
+ ${k>.6?txt(q[0],110,y+66,52,'pf',hl?NAVY:'#fff',1,'start')+txt(q[1],970,y+66,42,'mb',hl?NAVY:'#fff',1,'end'):''}<rect x=110 y=${y+92} width=860 height=22 rx=11 fill="${hl?'#e6e1d4':'#3a455c'}" opacity=${c((k-.8)*5)} /><rect x=110 y=${y+92} width=${860*q[2]/50*O(u,.9+i*.35,.6)} height=22 rx=11 fill="${q[3]}"/></g>`});
+ return r}
+function a3(t){const u=t-10.2;return page(3)+up(P(u,.1),wrap(['Extra Dry is','sweeter than Brut'],540,320,104,'pf',NAVY,'middle',1.12))+flute(310,1290,1.25,'#efe0a0',t)+flute(770,1290,1.25,'#efe0a0',t)+pill('Brut',310,1370,190,P(u,.4),G2,'#fff')+pill('Extra Dry',770,1370,290,P(u,.6),RED,'#fff')+up(P(u,.9),txt('under 12 g/L',310,1470,42,'mb',NAVY)+txt('12 to 17 g/L',770,1470,42,'mb',NAVY))}
+function a4(t){const u=t-14.2;return endcard(t,u,bottle(310,1330,.9,'#2f5a3d','#c9a24a',LA,-1.5)+bottle(770,1330,.9,'#2f5a3d','#c9a24a',LB,1.5)+pill('drier',310,1405,190,P(u,.5),G2,'#fff')+pill('sweeter',770,1405,250,P(u,.7),RED,'#fff'),'before you buy the bottle')}
+const VIDEO={end:17.4,cuts:[3.2,10.2,14.2],scenes:[a1,a2,a3,a4],pops:[1.7,3.8,4.15,4.5,4.85,5.2,5.55,7.4,10.6,10.8,14.8]};
