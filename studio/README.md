@@ -9,3 +9,5 @@ Setup: `cd studio && npm i` (fonts). Needs Python with playwright (Chromium), nu
 A video is one file in `videos/`. It draws SVG strings with the helpers in `lib.js` (`txt`, `wrap`, `up`, `sc`, `pill`, `bottle`, `glass`, `flute`, `grapes`, `pin`, `page`, `endcard`) and ends with `const VIDEO={end,cuts,scenes,pops}`. Times are in seconds; `scenes[i]` runs from `cuts[i-1]` to `cuts[i]`. `map.js` holds the France map (`MAP`) and the Bordeaux details (`BX`); `pouilly.js` and `bordeaux.js` show how to zoom. Copy the closest existing video to start a new one.
 
 Layout: keep text between y=220 and y=1530 and x=70 to 1010 (Instagram covers the rest). The question is on screen from the first frame.
+
+Still images: `python3 film.py still <name>` renders every slide of `SLIDES` in `stills/<name>.js` at 1080x1350. `tapwater.js` is a single student life image, `frenchnames.js` a carousel with maps (`PT` in `map.js` holds places on the France map).

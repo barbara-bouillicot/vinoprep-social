@@ -1,15 +1,17 @@
 """VinoPrep reel renderer.
   python3 film.py test <video> t1 t2 ...   -> out/<video>_<t>.jpg and out/<video>_sheet.jpg
+  python3 film.py still <name>             -> out/<name>/01.jpg ... (1080x1350) from SLIDES in stills/<name>.js
   python3 film.py make <video>             -> out/<video>.mp4 (1080x1920, 30 fps, original music)"""
 import sys,subprocess,os,re
 from playwright.sync_api import sync_playwright
 here=os.path.dirname(os.path.abspath(__file__));os.chdir(here);os.makedirs('out',exist_ok=True)
 mode,name=sys.argv[1:3];FPS=30
+page_name='stills/'+name if mode=='still' else name
 def run(fn):
     with sync_playwright() as p:
         b=p.chromium.launch();pg=b.new_page(viewport={'width':1080,'height':1920});errs=[]
         pg.on('pageerror',lambda e:errs.append(str(e)))
-        pg.goto(f'file://{here}/index.html#{name}')
+        pg.goto(f'file://{here}/index.html#{page_name}')
         pg.evaluate("Promise.all(['800 20px PF','600 20px MO','800 20px MO'].map(f=>document.fonts.load(f)))")
         if errs: sys.exit('JS error: '+'; '.join(errs))
         return fn(pg)
@@ -21,6 +23,19 @@ if mode=='test':
     from PIL import Image
     s=Image.new('RGB',(400*len(ts),711))
     for i,t in enumerate(ts): s.paste(Image.open(f'out/{name}_{t}.jpg').resize((400,711)),(400*i,0))
+    s.save(f'out/{name}_sheet.jpg')
+elif mode=='still':
+    os.makedirs(f'out/{name}',exist_ok=True)
+    def f(pg):
+        pg.evaluate("S.setAttribute('height',1350);S.setAttribute('viewBox','0 0 1080 1350')")
+        n=pg.evaluate('SLIDES.length')
+        for i in range(n):
+            pg.evaluate(f'S.innerHTML=DEFS+SLIDES[{i}]()');pg.screenshot(path=f'out/{name}/{i+1:02d}.jpg',type='jpeg',quality=95,clip={'x':0,'y':0,'width':1080,'height':1350})
+        return n
+    n=run(f)
+    from PIL import Image
+    s=Image.new('RGB',(480*min(n,4),600*-(-n//4)))
+    for i in range(n): s.paste(Image.open(f'out/{name}/{i+1:02d}.jpg').resize((480,600)),(480*(i%4),600*(i//4)))
     s.save(f'out/{name}_sheet.jpg')
 elif mode=='seg':
     a,z=int(sys.argv[3]),int(sys.argv[4]);o=sys.argv[5]

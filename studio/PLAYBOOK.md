@@ -2,7 +2,8 @@
 Living document: the weekly task reads it first and updates it.
 
 ## Rhythm
-Mon exam trap (video), Wed in 45 seconds (video), Fri wine myth (video), Sun save this (carousel). 18:00 Europe/Paris, Instagram and Facebook.
+Mon exam trap (video), Wed in 45 seconds (video), Fri wine myth (video), Sat student life (one funny image), Sun save this (carousel). 18:00 Europe/Paris, Instagram and Facebook.
+Once or twice a month, a post from Barbara replaces one of these, only with a photo and a true story she has sent. Never invent anything about her.
 
 Launch: 29 Dec 2026 (Tue 29, Thu 31, Sat 2 Jan, then the normal rhythm from Mon 4 Jan). Prepare at most 5 new posts per run, earliest dates first.
 
@@ -29,10 +30,14 @@ Decision on or after 26 Jan 2027 (four weeks): if the median Reel is still under
 - Average watch time under 4 seconds: the opening is the problem. Good watch time but few views: distribution is the problem, not content.
 
 ## Already covered
-Pouilly-Fumé vs Pouilly-Fuissé, Burgundy levels, Extra Dry vs Brut, ruby vs tawny, Left vs Right Bank, white from black grapes. Carousels planned: "Chablis isn't a grape: 8 French names and what's inside" (10 Jan), "How to read a Rioja label" (17 Jan).
+Pouilly-Fumé vs Pouilly-Fuissé, Burgundy levels, Extra Dry vs Brut, ruby vs tawny, Left vs Right Bank, white from black grapes. Carousels planned: "Chablis isn't a grape: 8 French names and what's inside" (3 Jan), "How to read a Rioja label" (10 Jan). Student life: tap water tasting note.
 
-## Approval
-Barbara approves every batch. Posts are created in Zernio with `requires_approval: true` and a date; they only go out once she says yes (then `posts_review_post`, decision approve). She can switch to full autopilot whenever she asks.
+## Autopilot
+On 28 Dec 2026 Barbara asked for full management without approving posts. The weekly task schedules posts itself, at least 2 days ahead, and reports what is coming so she can say no.
+Not included: spending money, ads, replying to comments or messages, following accounts, deleting posts, changing the profile.
+
+## Student life rules
+A joke a WSET student recognises at once (tasting notes, flashcards, maps, exam nerves, annoying friends at dinner). Kind, never about getting drunk, never mocking a person, a country or WSET. Understandable in 3 seconds.
 
 ## Log
-- 28 Dec 2026: new strategy. Six videos made and approved, launch moved to 29 December at Barbara's request. File names keep their first planned dates: trust the Zernio dates. Dates: Extra Dry 29 Dec, white from black grapes 31 Dec, Pouilly 2 Jan, Port 4 Jan, Burgundy 6 Jan, Bordeaux 8 Jan. No carousel on Sun 3 Jan.
+- 28 Dec 2026: new strategy. Six videos made and approved, launch moved to 29 December at Barbara's request. File names keep their first planned dates: trust the Zernio dates. Dates: Extra Dry 29 Dec, white from black grapes 31 Dec, Pouilly 2 Jan, Port 4 Jan, Burgundy 6 Jan, Bordeaux 8 Jan. Student life tap water image 30 Dec. Carousel of French names 3 Jan.
