@@ -4,6 +4,8 @@ Living document: the weekly task reads it first and updates it.
 ## Rhythm
 Mon exam trap (video), Wed in 45 seconds (video), Fri wine myth (video), Sun save this (carousel). 18:00 Europe/Paris, Instagram and Facebook.
 
+The new rhythm starts on Monday 11 January 2027: never create a post dated before that.
+
 ## Rules
 - One idea per post. Question or surprise on screen from the first frame. No logo opening.
 - Something moves or is shown: map, bottle, glass, grape, diagram. Never plain text on a plain background.
