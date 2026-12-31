@@ -30,7 +30,8 @@ Decision on or after 26 Jan 2027 (four weeks): if the median Reel is still under
 - Average watch time under 4 seconds: the opening is the problem. Good watch time but few views: distribution is the problem, not content.
 
 ## Already covered
-Pouilly-Fumé vs Pouilly-Fuissé, Burgundy levels, Extra Dry vs Brut, ruby vs tawny, Left vs Right Bank, white from black grapes. Carousels planned: "Chablis isn't a grape: 8 French names and what's inside" (3 Jan), "How to read a Rioja label" (10 Jan). Student life: tap water tasting note.
+Pouilly-Fumé vs Pouilly-Fuissé, Burgundy levels, Extra Dry vs Brut, ruby vs tawny, Left vs Right Bank, white from black grapes. Pinot Grigio vs Pinot Gris, tank vs bottle bubbles (Prosecco, Champagne, Cava), how rosé is made. Carousels: "Chablis isn't a grape: 8 French names and what's inside" (3 Jan), "How to read a Rioja label" (10 Jan). Student life: tap water tasting note, map of France according to a WSET student.
+App mentioned in captions: Bordeaux (8 Jan), bubbles (13 Jan). Next mention: 17 Jan at the earliest.
 
 ## Autopilot
 On 28 Dec 2026 Barbara asked for full management without approving posts. The weekly task schedules posts itself, at least 2 days ahead, and reports what is coming so she can say no.
@@ -41,3 +42,5 @@ A joke a WSET student recognises at once (tasting notes, flashcards, maps, exam 
 
 ## Log
 - 28 Dec 2026: new strategy. Six videos made and approved, launch moved to 29 December at Barbara's request. File names keep their first planned dates: trust the Zernio dates. Dates: Extra Dry 29 Dec, white from black grapes 31 Dec, Pouilly 2 Jan, Port 4 Jan, Burgundy 6 Jan, Bordeaux 8 Jan. Student life tap water image 30 Dec. Carousel of French names 3 Jan.
+- 31 Dec 2026, first weekly run. Published on both platforms, no failure: Extra Dry (29 Dec), tap water (30 Dec). Early figures, too young to judge (under 3 days). Extra Dry on Instagram after 2 days: 125 views, reach 100, 2 likes, 1 save, 0 comments, 0 shares, average watch 5.6 s of 17 s, skip rate 62.4%. On Facebook: 1 view. Tap water after 16 hours: 0 on both, probably not counted yet, check again next week. Followers: 2 and 2, no change. No medians yet. Decision: no change.
+  Scheduled: France map 9 Jan, Rioja label 10 Jan, Pinot 11 Jan, bubbles 13 Jan, rosé 15 Jan. First empty slots for the next run: Sat 16 Jan (student life), Sun 17 Jan (carousel).
